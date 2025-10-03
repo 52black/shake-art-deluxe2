@@ -51,7 +51,7 @@ color_inverse_limited = make_color_hsv(color_get_hue(color_inverse), color_get_s
 
 settings_line = instance_create_depth(0, 0, 2, obj_settingsline);
 settings_line.x_real = [43, 170, 298];
-settings_line.y_real = [382, 382, 382];
+settings_line.y_real = [402, 402, 402]; // 向下移动20像素 (从382改为402)
 
 
 undoredo = [];

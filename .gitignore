@@ -1,0 +1,38 @@
+# GameMaker Studio 2 build files and cache
+*.yyc
+*.yyz
+*.exe
+*.dll
+*.so
+*.dylib
+cache/
+Cache/
+Configs/
+
+# Temporary and build files
+*.tmp
+*.temp
+*.log
+*.bak
+*.backup
+*~
+.DS_Store
+Thumbs.db
+
+# Build scripts and local configuration (not needed for source distribution)
+build_html5.bat
+local_settings.json
+
+# IDE and system files
+.vscode/
+.idea/
+*.swp
+*.swo
+.project
+.settings/
+
+# Keep important files for AGPL compliance
+!LICENSE.md
+!README.md
+!AGPL_COMPLIANCE.md
+!.gitignore
