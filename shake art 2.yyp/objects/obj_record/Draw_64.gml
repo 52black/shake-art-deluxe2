@@ -17,9 +17,9 @@ if (surface_exists(guiSurface)) {
 
 	if (hovered) {
 		draw_set_color(c_black);
-		tool_name = "Record GIF";
-		tool_desc = "May freeze temporarily on browser but that's just loading!";
-		tool_desc2 = "Records a 1 second GIF of the current canvas.";
+		tool_name = "录制GIF";
+		tool_desc = "在浏览器中可能会暂时冻结，但这只是在加载中！";
+		tool_desc2 = "录制当前画布的1秒GIF。";
 		draw_set_color(c_olive);
 		draw_rectangle(mouse_x + 10, mouse_y, mouse_x + 18 + string_width(tool_desc), mouse_y + 75, false);
 		draw_set_color(c_black);

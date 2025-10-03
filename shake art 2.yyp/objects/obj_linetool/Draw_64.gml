@@ -16,9 +16,9 @@ if (surface_exists(guiSurface)) {
 
 	if (hovered) {
 		draw_set_color(c_black);
-		tool_name = "Line";
-		tool_desc = "Draws a line. Left Click to add points to the line.";
-		tool_desc2 = "Right Click or swap to a different tool to finish the line.";
+		tool_name = "线条";
+		tool_desc = "绘制线条。左键点击添加线条点。";
+		tool_desc2 = "右键点击或切换到其他工具来完成线条。";
 		draw_set_color(c_olive);
 		draw_rectangle(mouse_x + 10, mouse_y, mouse_x + 18 + string_width(tool_desc2), mouse_y + 75, false);
 		draw_set_color(c_black);

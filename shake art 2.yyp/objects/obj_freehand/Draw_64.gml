@@ -17,8 +17,8 @@ if (surface_exists(guiSurface)) {
 
 	if (hovered) {
 		draw_set_color(c_black);
-		tool_name = "Freehand";
-		tool_desc = "Draws a freehand line. Go slower for smoother lines!";
+		tool_name = "自由绘制";
+		tool_desc = "绘制自由线条。画得慢一些线条会更平滑！";
 		draw_set_color(c_olive);
 		draw_rectangle(mouse_x + 10, mouse_y, mouse_x + 18 + string_width(tool_desc), mouse_y + 50, false);
 		draw_set_color(c_black);

@@ -17,8 +17,8 @@ if (surface_exists(guiSurface)) {
 
 	if (hovered) {
 		draw_set_color(c_black);
-		tool_name = "Color Picker";
-		tool_desc = "Copies the color, width, shake speed, and shake intensity of the selected line.";
+		tool_name = "颜色选择器";
+		tool_desc = "复制选中线条的颜色、宽度、抖动速度和抖动强度。";
 		draw_set_color(c_olive);
 		draw_rectangle(mouse_x + 10, mouse_y, mouse_x + 18 + string_width(tool_desc), mouse_y + 50, false);
 		draw_set_color(c_black);

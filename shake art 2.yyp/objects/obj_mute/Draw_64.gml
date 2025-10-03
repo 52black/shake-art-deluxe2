@@ -17,8 +17,8 @@ if (surface_exists(guiSurface)) {
 	}
 	if (hovered) {
 		draw_set_color(c_black);
-		tool_name = "Toggle Mute";
-		tool_desc = "Mutes/Unmutes audio.";
+		tool_name = "切换静音";
+		tool_desc = "静音/取消静音音频。";
 		draw_set_color(c_olive);
 		draw_rectangle(mouse_x + 10, mouse_y, mouse_x + 18 + string_width(tool_desc), mouse_y + 50, false);
 		draw_set_color(c_black);

@@ -13,9 +13,9 @@ if (surface_exists(guiSurface)) {
 	else if (hovered && !selected && obj_draw_handler.undoindex > 0) {
 		draw_sprite_ext(spr_undo, -1, x, y, 1, 1, 0, obj_draw_handler.color_inverse_limited, 1);
 		draw_set_color(c_black);
-		tool_name = "Undo";
-		tool_desc = "Undoes.";
-		tool_desc2 = "Press R to clear the canvas.";
+		tool_name = "撤销";
+		tool_desc = "撤销操作。";
+		tool_desc2 = "按R键清空画布。";
 		draw_set_color(c_olive);
 		draw_rectangle(mouse_x + 10, mouse_y, mouse_x + 18 + string_width(tool_desc2), mouse_y + 75, false);
 		draw_set_color(c_black);

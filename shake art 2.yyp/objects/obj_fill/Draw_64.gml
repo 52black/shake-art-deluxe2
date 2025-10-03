@@ -17,9 +17,9 @@ if (surface_exists(guiSurface)) {
 
 	if (hovered) {
 		draw_set_color(c_black);
-		tool_name = "Line Fill";
-		tool_desc = "Pastes the current line attributes onto a selected line.";
-		tool_desc2 = "Can also paste to the background color.";
+		tool_name = "线条填充";
+		tool_desc = "将当前线条属性粘贴到选中的线条上。";
+		tool_desc2 = "也可以粘贴到背景颜色。";
 		draw_set_color(c_olive);
 		draw_rectangle(mouse_x + 10, mouse_y, mouse_x + 18 + string_width(tool_desc), mouse_y + 75, false);
 		draw_set_color(c_black);

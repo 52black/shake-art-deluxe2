@@ -17,8 +17,8 @@ if (surface_exists(guiSurface)) {
 
 	if (hovered) {
 		draw_set_color(c_black);
-		tool_name = "Line Eraser";
-		tool_desc = "Erases lines. The line that will be erased changes color while hovered.";
+		tool_name = "线条橡皮擦";
+		tool_desc = "擦除线条。悬停时要擦除的线条会变色。";
 		draw_set_color(c_olive);
 		draw_rectangle(mouse_x + 10, mouse_y, mouse_x + 18 + string_width(tool_desc), mouse_y + 50, false);
 		draw_set_color(c_black);

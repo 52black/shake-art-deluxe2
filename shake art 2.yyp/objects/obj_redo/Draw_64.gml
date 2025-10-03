@@ -12,8 +12,8 @@ if (surface_exists(guiSurface)) {
 	else if (hovered && !selected && obj_draw_handler.undoindex < array_length(obj_draw_handler.undoredo)) {
 		draw_sprite_ext(spr_undo, -1, x, y, -1, 1, 0, obj_draw_handler.color_inverse_limited, 1);
 		draw_set_color(c_black);
-		tool_name = "Redo";
-		tool_desc = "Redoes.";
+		tool_name = "重做";
+		tool_desc = "重做操作。";
 		draw_set_color(c_olive);
 		draw_rectangle(mouse_x + 10, mouse_y, mouse_x + 18 + string_width(tool_desc), mouse_y + 50, false);
 		draw_set_color(c_black);

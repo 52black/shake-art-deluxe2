@@ -18,9 +18,9 @@ if (surface_exists(guiSurface)) {
 
 	if (hovered) {
 		draw_set_color(c_black);
-		tool_name = "Background Line";
-		tool_desc = "Useful for coloring!";
-		tool_desc2 = "Draws a line in the background with no shake.";
+		tool_name = "背景线条";
+		tool_desc = "对着色很有用！";
+		tool_desc2 = "在背景绘制无抖动的线条。";
 		draw_set_color(c_olive);
 		draw_rectangle(mouse_x + 10, mouse_y, mouse_x + 18 + string_width(tool_desc2), mouse_y + 75, false);
 		draw_set_color(c_black);

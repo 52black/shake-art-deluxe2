@@ -10,8 +10,8 @@ if (surface_exists(guiSurface)) {
 	
 	if (hovered && !held) {
 		draw_set_color(c_black);
-		tool_name = "Intensity";
-		tool_desc = "Changes the intensity of the line to be drawn.";
+		tool_name = "强度";
+		tool_desc = "改变要绘制线条的强度。";
 		draw_set_color(c_olive);
 		draw_rectangle(mouse_x + 10, mouse_y, mouse_x + 18 + string_width(tool_desc), mouse_y + 50, false);
 		draw_set_color(c_black);
